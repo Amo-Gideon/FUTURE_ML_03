@@ -1,48 +1,151 @@
-# FUTURE_ML_03: AI-Powered Resume Screening & Candidate Ranking System
-## Future Interns Machine Learning Internship | Task 03
+# 🚀 AI-Powered Resume Screening & Candidate Ranking System  
+### *Future Interns ML Internship – Task 03*
 
 ---
 
-### 🔍 Project Overview
-This project implements an end-to-end NLP-driven resume screening system designed to automate candidate evaluation for recruiters. The system parses resumes (PDF/text), extracts key skills, matches candidates against job descriptions, and ranks applicants based on role fit — reducing manual work and making hiring more data-driven.
+## 🧠 Overview
 
-The tool addresses a critical pain point in recruitment: time-consuming manual resume screening. By leveraging NLP and machine learning, it streamlines the process, identifies top talent faster, and highlights skill gaps for each candidate.
+Recruitment today is overwhelmed by **volume, bias, and inefficiency**. This project presents a **production-ready, NLP-driven resume screening system** that automates candidate evaluation and ranking.
 
-### ✨ Key Features
-- PDF Resume Parsing: Extract text from PDF resumes using PDFPlumber
-- Text Preprocessing: Clean and normalize unstructured resume text (remove noise, stopwords, lemmatization)
-- Advanced Skill Extraction: Use spaCy’s PhraseMatcher to identify technical/soft skills
-- Job-Resume Matching: TF-IDF vectorization + cosine similarity for accurate fit scoring
-- Weighted Scoring: Combine similarity, skill match, education, and experience for holistic ranking
-- Skill Gap Analysis: Highlight missing required skills for each candidate
-- Interactive UI: Streamlit dashboard for easy use by non-technical recruiters
-- Downloadable Results: Export ranked candidates as CSV for record-keeping
+The system processes resumes (PDF/text), extracts structured insights, evaluates candidates against job descriptions, and generates **interpretable rankings with skill gap analysis**—turning manual screening into a **data-driven pipeline**.
 
-### 🛠️ Tech Stack
-#### Core Technologies
+---
+
+## 🎯 Objectives
+
+- Automate resume screening at scale  
+- Improve candidate-job matching accuracy  
+- Provide explainable ranking results  
+- Identify skill gaps for better hiring decisions  
+
+---
+
+## ✨ Key Features
+
+- 📄 **PDF Resume Parsing** – Extract text using PDFPlumber  
+- 🧹 **Text Preprocessing** – Cleaning, tokenization, lemmatization  
+- 🧩 **Skill Extraction** – spaCy PhraseMatcher for technical + soft skills  
+- 🎯 **Job Matching** – TF-IDF + cosine similarity  
+- ⚖️ **Weighted Scoring** – Multi-factor ranking system  
+- 🔍 **Skill Gap Analysis** – Missing skills per candidate  
+- 🖥️ **Streamlit UI** – Interactive dashboard for recruiters  
+- 📥 **CSV Export** – Download ranked candidates  
+
+---
+
+## 🏗️ System Architecture
+
+```
+Job Description
+       ↓
+Resume (PDF/Text) → Preprocessing → Skill Extraction
+       ↓
+TF-IDF Vectorization + Cosine Similarity
+       ↓
+Weighted Scoring Engine
+       ↓
+Ranking + Skill Gap Analysis
+       ↓
+Streamlit Dashboard
+```
+
+---
+
+## 🛠️ Tech Stack
+
+### Core
 - Python 3.8+
-- Streamlit (Interactive UI)
-- Pandas (Data Processing)
+- Pandas
+- Streamlit
 
-#### NLP & Machine Learning
-- spaCy (Skill Extraction, Text Processing)
-- NLTK (Stopword Removal, Tokenization)
-- Scikit-learn (TF-IDF, Cosine Similarity)
+### NLP & ML
+- spaCy
+- NLTK
+- Scikit-learn
 
-#### PDF Parsing
-- PDFPlumber (Extract text from PDFs)
+### PDF Processing
+- PDFPlumber
 
-### 📊 Dataset
-The project uses the **Kaggle Resume Dataset**, which includes text-based resumes across multiple job categories and a CSV file with resume metadata.
+---
 
-Dataset Link: [Kaggle Resume Dataset](https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset)
+## 📊 Dataset
 
-*Note: The large "Resumes" folder is ignored via .gitignore to optimize GitHub upload size.*
+- **Kaggle Resume Dataset**  
+https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset  
 
-### 🚀 How to Run
-Follow these steps to run the system locally:
+---
 
-#### 1. Clone the Repository
-```bash
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+```
 git clone https://github.com/Amo-Gideon/FUTURE_ML_03.git
 cd FUTURE_ML_03
+```
+
+### 2. Install Dependencies
+```
+pip install -r requirements.txt
+python -m spacy download en_core_web_sm
+```
+
+### 3. Run the App
+```
+streamlit run app.py
+```
+
+---
+
+## 🧪 How to Use
+
+1. Paste job description  
+2. Select required skills  
+3. Upload resumes (PDF) or use dataset  
+4. Click **"Rank Candidates"**  
+5. View rankings and skill gaps  
+
+---
+
+## 📈 Outputs
+
+- 🏆 Ranked candidates with scores  
+- 🧠 Extracted skills  
+- ⚠️ Skill gaps  
+- 📊 Downloadable CSV  
+- 🌟 Top candidate highlight  
+
+---
+
+## 📸 Demo Screenshots
+
+### 1. Job Description Setup
+![Job Description Setup](demo/02_job_desc_setup.png)
+
+### 2. Uploading Resumes
+![Uploading Resumes](demo/03_upload_resumes.png)
+
+### 3. Ranking Results
+![Ranking Results](demo/05_results_table.png)
+
+### 4. Top Candidate Recommendation
+![Top Candidate](demo/06_top_candidate.png)
+
+---
+
+## 👨‍💻 Author
+
+**Appau Gideon Kofi Amo**  
+MSc Software Engineering (AI/ML), USTC  
+
+---
+
+## 🔗 Links
+
+- GitHub: https://github.com/Amo-Gideon/FUTURE_ML_03  
+- Dataset: https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset  
+
+---
+
+## ⭐ Final Note
+
+This project demonstrates the ability to build a **practical, scalable AI system** that bridges machine learning and real-world applications.
